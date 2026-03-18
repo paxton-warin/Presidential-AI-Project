@@ -1,0 +1,452 @@
+{
+  "supportGroups": [
+    {
+      "id": "breast-cancer-warriors",
+      "name": "Breast Cancer Warriors",
+      "description": "A supportive community for breast cancer patients and survivors sharing experiences and encouragement.",
+      "cancerTypes": [
+        "breast"
+      ],
+      "meetingType": "hybrid",
+      "meetingFrequency": "weekly",
+      "website": "https://breastcancerwarriors.org",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "memberCount": 248,
+      "scores": {
+        "emotionalSupport": 0.95,
+        "practicalAdvice": 0.88,
+        "peerConnection": 0.92,
+        "professionalModeration": 0.85,
+        "accessibility": 0.9
+      },
+      "rating": 4.9,
+      "reviewCount": 156,
+      "ageGroup": "all",
+      "focusAreas": [
+        "emotional support",
+        "treatment experiences",
+        "survivorship"
+      ],
+      "hasOnlineOption": true,
+      "hasCaregiverSupport": true,
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "lung-cancer-alliance-nova",
+      "name": "Lung Cancer Alliance - Northern Virginia",
+      "description": "Supporting lung cancer patients and families through education, advocacy, and peer support.",
+      "cancerTypes": [
+        "lung"
+      ],
+      "meetingType": "in-person",
+      "meetingFrequency": "bi-weekly",
+      "website": "https://lungcanceralliance.org/nova",
+      "zipCode": "22201",
+      "location": "Arlington, VA",
+      "memberCount": 124,
+      "scores": {
+        "emotionalSupport": 0.88,
+        "practicalAdvice": 0.92,
+        "peerConnection": 0.85,
+        "professionalModeration": 0.9,
+        "accessibility": 0.75
+      },
+      "rating": 4.7,
+      "reviewCount": 89,
+      "ageGroup": "all",
+      "focusAreas": [
+        "treatment options",
+        "advocacy",
+        "research updates"
+      ],
+      "hasOnlineOption": false,
+      "hasCaregiverSupport": true,
+      "address": "1635 N George Mason Dr",
+      "city": "Arlington",
+      "state": "VA"
+    },
+    {
+      "id": "young-adults-with-cancer",
+      "name": "Young Adults with Cancer",
+      "description": "Community for cancer patients and survivors ages 18-39, addressing unique challenges faced by young adults.",
+      "cancerTypes": [
+        "breast",
+        "lung",
+        "leukemia",
+        "lymphoma",
+        "melanoma",
+        "colorectal",
+        "other"
+      ],
+      "meetingType": "online",
+      "meetingFrequency": "weekly",
+      "website": "https://youngadultscancer.org",
+      "zipCode": "20001",
+      "location": "Washington, DC",
+      "memberCount": 312,
+      "scores": {
+        "emotionalSupport": 0.94,
+        "practicalAdvice": 0.86,
+        "peerConnection": 0.96,
+        "professionalModeration": 0.82,
+        "accessibility": 0.98
+      },
+      "rating": 4.8,
+      "reviewCount": 203,
+      "ageGroup": "18-39",
+      "focusAreas": [
+        "career concerns",
+        "relationships",
+        "fertility",
+        "social life"
+      ],
+      "hasOnlineOption": true,
+      "hasCaregiverSupport": false,
+      "address": "1000 Florida Ave NE",
+      "city": "Washington",
+      "state": "DC"
+    },
+    {
+      "id": "caregiver-support-network",
+      "name": "Caregiver Support Network",
+      "description": "Support group specifically for family members and caregivers of cancer patients.",
+      "cancerTypes": [
+        "breast",
+        "lung",
+        "prostate",
+        "colorectal",
+        "leukemia",
+        "lymphoma",
+        "pancreatic",
+        "melanoma",
+        "bladder",
+        "other"
+      ],
+      "meetingType": "hybrid",
+      "meetingFrequency": "weekly",
+      "website": "https://caregiversupportnetwork.org",
+      "zipCode": "22304",
+      "location": "Alexandria, VA",
+      "memberCount": 156,
+      "scores": {
+        "emotionalSupport": 0.96,
+        "practicalAdvice": 0.91,
+        "peerConnection": 0.89,
+        "professionalModeration": 0.88,
+        "accessibility": 0.92
+      },
+      "rating": 4.9,
+      "reviewCount": 134,
+      "ageGroup": "all",
+      "focusAreas": [
+        "self-care",
+        "managing stress",
+        "communication",
+        "practical caregiving tips"
+      ],
+      "hasOnlineOption": true,
+      "hasCaregiverSupport": true,
+      "address": "4660 Kenmore Ave",
+      "city": "Alexandria",
+      "state": "VA"
+    },
+    {
+      "id": "prostate-cancer-support-dmv",
+      "name": "Prostate Cancer Support - DMV",
+      "description": "Men supporting men through prostate cancer diagnosis, treatment, and recovery.",
+      "cancerTypes": [
+        "prostate"
+      ],
+      "meetingType": "in-person",
+      "meetingFrequency": "monthly",
+      "website": "https://prostatecancerdmv.org",
+      "zipCode": "20910",
+      "location": "Silver Spring, MD",
+      "memberCount": 89,
+      "scores": {
+        "emotionalSupport": 0.82,
+        "practicalAdvice": 0.94,
+        "peerConnection": 0.88,
+        "professionalModeration": 0.86,
+        "accessibility": 0.7
+      },
+      "rating": 4.6,
+      "reviewCount": 67,
+      "ageGroup": "50+",
+      "focusAreas": [
+        "treatment decisions",
+        "side effects",
+        "quality of life"
+      ],
+      "hasOnlineOption": false,
+      "hasCaregiverSupport": true,
+      "address": "8720 Georgia Ave",
+      "city": "Silver Spring",
+      "state": "MD"
+    },
+    {
+      "id": "colorectal-cancer-circle",
+      "name": "Colorectal Cancer Circle",
+      "description": "Peer support group for colorectal cancer patients focusing on open discussion and shared experiences.",
+      "cancerTypes": [
+        "colorectal"
+      ],
+      "meetingType": "hybrid",
+      "meetingFrequency": "bi-weekly",
+      "website": "https://colorectalcancercircle.org",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "memberCount": 76,
+      "scores": {
+        "emotionalSupport": 0.87,
+        "practicalAdvice": 0.9,
+        "peerConnection": 0.85,
+        "professionalModeration": 0.88,
+        "accessibility": 0.85
+      },
+      "rating": 4.7,
+      "reviewCount": 52,
+      "ageGroup": "all",
+      "focusAreas": [
+        "nutrition",
+        "lifestyle changes",
+        "treatment journey"
+      ],
+      "hasOnlineOption": true,
+      "hasCaregiverSupport": true,
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "leukemia-lymphoma-society-dmv",
+      "name": "Leukemia & Lymphoma Society - DMV Chapter",
+      "description": "Official LLS support group providing resources, education, and peer support for blood cancer patients.",
+      "cancerTypes": [
+        "leukemia",
+        "lymphoma"
+      ],
+      "meetingType": "hybrid",
+      "meetingFrequency": "weekly",
+      "website": "https://lls.org/dmv",
+      "zipCode": "20814",
+      "location": "Bethesda, MD",
+      "memberCount": 198,
+      "scores": {
+        "emotionalSupport": 0.9,
+        "practicalAdvice": 0.95,
+        "peerConnection": 0.88,
+        "professionalModeration": 0.96,
+        "accessibility": 0.92
+      },
+      "rating": 4.8,
+      "reviewCount": 178,
+      "ageGroup": "all",
+      "focusAreas": [
+        "treatment updates",
+        "clinical trials",
+        "financial assistance",
+        "advocacy"
+      ],
+      "hasOnlineOption": true,
+      "hasCaregiverSupport": true,
+      "address": "4940 St Elmo Ave",
+      "city": "Bethesda",
+      "state": "MD"
+    },
+    {
+      "id": "melanoma-warriors-va",
+      "name": "Melanoma Warriors Virginia",
+      "description": "Support community for melanoma patients focusing on awareness, prevention, and survivorship.",
+      "cancerTypes": [
+        "melanoma"
+      ],
+      "meetingType": "online",
+      "meetingFrequency": "monthly",
+      "website": "https://melanomava.org",
+      "zipCode": "22191",
+      "location": "Woodbridge, VA",
+      "memberCount": 67,
+      "scores": {
+        "emotionalSupport": 0.85,
+        "practicalAdvice": 0.88,
+        "peerConnection": 0.82,
+        "professionalModeration": 0.8,
+        "accessibility": 0.95
+      },
+      "rating": 4.5,
+      "reviewCount": 43,
+      "ageGroup": "all",
+      "focusAreas": [
+        "sun safety",
+        "immunotherapy experiences",
+        "body image"
+      ],
+      "hasOnlineOption": true,
+      "hasCaregiverSupport": false,
+      "address": "2296 Opitz Blvd",
+      "city": "Woodbridge",
+      "state": "VA"
+    },
+    {
+      "id": "pancreatic-cancer-network",
+      "name": "Pancreatic Cancer Action Network - DC",
+      "description": "National organization's local chapter providing support, resources, and hope for pancreatic cancer patients.",
+      "cancerTypes": [
+        "pancreatic"
+      ],
+      "meetingType": "hybrid",
+      "meetingFrequency": "bi-weekly",
+      "website": "https://pancan.org/dc",
+      "zipCode": "20036",
+      "location": "Washington, DC",
+      "memberCount": 54,
+      "scores": {
+        "emotionalSupport": 0.92,
+        "practicalAdvice": 0.93,
+        "peerConnection": 0.86,
+        "professionalModeration": 0.94,
+        "accessibility": 0.88
+      },
+      "rating": 4.8,
+      "reviewCount": 48,
+      "ageGroup": "all",
+      "focusAreas": [
+        "treatment options",
+        "clinical trials",
+        "nutrition",
+        "family support"
+      ],
+      "hasOnlineOption": true,
+      "hasCaregiverSupport": true,
+      "address": "1225 Connecticut Ave NW",
+      "city": "Washington",
+      "state": "DC"
+    },
+    {
+      "id": "bladder-cancer-advocacy-network",
+      "name": "Bladder Cancer Advocacy Network - Mid-Atlantic",
+      "description": "Peer support and advocacy group for bladder cancer patients and survivors.",
+      "cancerTypes": [
+        "bladder"
+      ],
+      "meetingType": "in-person",
+      "meetingFrequency": "monthly",
+      "website": "https://bcan.org/mid-atlantic",
+      "zipCode": "21201",
+      "location": "Baltimore, MD",
+      "memberCount": 42,
+      "scores": {
+        "emotionalSupport": 0.84,
+        "practicalAdvice": 0.89,
+        "peerConnection": 0.8,
+        "professionalModeration": 0.85,
+        "accessibility": 0.72
+      },
+      "rating": 4.6,
+      "reviewCount": 31,
+      "ageGroup": "all",
+      "focusAreas": [
+        "treatment decisions",
+        "quality of life",
+        "advocacy"
+      ],
+      "hasOnlineOption": false,
+      "hasCaregiverSupport": true,
+      "address": "419 W Redwood St",
+      "city": "Baltimore",
+      "state": "MD"
+    },
+    {
+      "id": "cancer-wellness-meditation",
+      "name": "Cancer Wellness & Meditation Circle",
+      "description": "Holistic support group focusing on mindfulness, meditation, and wellness practices for cancer patients.",
+      "cancerTypes": [
+        "breast",
+        "lung",
+        "prostate",
+        "colorectal",
+        "leukemia",
+        "lymphoma",
+        "pancreatic",
+        "melanoma",
+        "bladder",
+        "other"
+      ],
+      "meetingType": "hybrid",
+      "meetingFrequency": "weekly",
+      "website": "https://cancerwellnesscircle.org",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "memberCount": 134,
+      "scores": {
+        "emotionalSupport": 0.98,
+        "practicalAdvice": 0.75,
+        "peerConnection": 0.9,
+        "professionalModeration": 0.92,
+        "accessibility": 0.94
+      },
+      "rating": 4.9,
+      "reviewCount": 112,
+      "ageGroup": "all",
+      "focusAreas": [
+        "meditation",
+        "yoga",
+        "stress reduction",
+        "spiritual wellness"
+      ],
+      "hasOnlineOption": true,
+      "hasCaregiverSupport": true,
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "cancer-survivors-fitness",
+      "name": "Cancer Survivors Fitness Group",
+      "description": "Exercise and fitness support group designed specifically for cancer patients and survivors.",
+      "cancerTypes": [
+        "breast",
+        "lung",
+        "prostate",
+        "colorectal",
+        "leukemia",
+        "lymphoma",
+        "pancreatic",
+        "melanoma",
+        "bladder",
+        "other"
+      ],
+      "meetingType": "in-person",
+      "meetingFrequency": "weekly",
+      "website": "https://cancersurvivorsfitness.org",
+      "zipCode": "22033",
+      "location": "Fairfax, VA",
+      "memberCount": 89,
+      "scores": {
+        "emotionalSupport": 0.82,
+        "practicalAdvice": 0.9,
+        "peerConnection": 0.88,
+        "professionalModeration": 0.85,
+        "accessibility": 0.75
+      },
+      "rating": 4.7,
+      "reviewCount": 78,
+      "ageGroup": "all",
+      "focusAreas": [
+        "exercise",
+        "physical recovery",
+        "energy management",
+        "social connection"
+      ],
+      "hasOnlineOption": false,
+      "hasCaregiverSupport": false,
+      "address": "3301 Woodburn Rd",
+      "city": "Fairfax",
+      "state": "VA"
+    }
+  ]
+}

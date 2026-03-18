@@ -1,0 +1,9 @@
+{
+  "name": "John Doe",
+  "Location": "123 Bob Street, Richmond, VA 12345",
+  "Position": "Head Surgeon",
+  "Specializations": ["Radiotherapy", "Bone marrow transplants"],
+  "Languages": ["English", "Spanish"],
+  "Insurance Network": ["Aetna"],
+  "Credentials/Experience": ["Best Doctor by the Washingtonian 2025", "MD from Harvard Medical School", "18 years in practice"]
+}

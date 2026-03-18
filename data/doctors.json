@@ -1,0 +1,3727 @@
+{
+  "doctors": [
+    {
+      "id": "ajay-dar",
+      "name": "Ajay Dar",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "20176",
+      "location": "Leesburg, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 15,
+      "rating": 4.8,
+      "patientCount": 1100,
+      "education": "MD, University of Virginia",
+      "clinicalTrials": 6,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast",
+        "lung",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "takes time to explain options",
+        "collaborative in decision-making"
+      ],
+      "awards": [
+        "Top Doctor 2023"
+      ],
+      "scores": {
+        "waitTime": 0.91,
+        "communication": 0.92,
+        "emotionalSupport": 0.73,
+        "knowledgeable": 0.79,
+        "personalConnection": 0.6,
+        "experience": 0.5965
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "Medicare",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "224 Cornwall St NW",
+      "city": "Leesburg",
+      "state": "VA"
+    },
+    {
+      "id": "alexander-spira",
+      "name": "Alexander I Spira",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 22,
+      "rating": 4.9,
+      "patientCount": 1400,
+      "education": "MD, PhD, Georgetown University",
+      "clinicalTrials": 15,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "highly data-driven",
+        "experienced with complex cases",
+        "open to innovative or experimental therapies"
+      ],
+      "awards": [
+        "Top Doctor 2023",
+        "Research Excellence Award",
+        "Patient Choice Award"
+      ],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.77,
+        "emotionalSupport": 0.72,
+        "knowledgeable": 0.74,
+        "personalConnection": 0.6,
+        "experience": 0.897
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Foundation Grants"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "alina-huang",
+      "name": "Alina Huang",
+      "specialty": "Medical Oncology",
+      "hospital": "Inova Cancer Center",
+      "zipCode": "22304",
+      "location": "Alexandria, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 12,
+      "rating": 4.7,
+      "patientCount": 850,
+      "education": "MD, Johns Hopkins University",
+      "clinicalTrials": 5,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast",
+        "melanoma",
+        "lymphoma"
+      ],
+      "doctorStyles": [
+        "calm and reassuring",
+        "patient and a good listener",
+        "holistic and whole-person oriented"
+      ],
+      "awards": [
+        "Compassionate Care Award"
+      ],
+      "scores": {
+        "waitTime": 0.75,
+        "communication": 0.69,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.78,
+        "experience": 0.756
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "POS",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": false,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "4660 Kenmore Ave",
+      "city": "Alexandria",
+      "state": "VA"
+    },
+    {
+      "id": "amit-sarma",
+      "name": "Amit Sarma",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "20176",
+      "location": "Leesburg, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 14,
+      "rating": 4.8,
+      "patientCount": 950,
+      "education": "MD, University of Pennsylvania",
+      "clinicalTrials": 7,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "leukemia",
+        "lymphoma",
+        "breast"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "collaborative in decision-making",
+        "proactive and responsive"
+      ],
+      "awards": [
+        "Excellence in Hematology"
+      ],
+      "scores": {
+        "waitTime": 0.49,
+        "communication": 0.8,
+        "emotionalSupport": 0.76,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.82,
+        "experience": 0.76
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "Medicare"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "POS",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care",
+          "State Programs"
+        ]
+      },
+      "address": "224 Cornwall St NW",
+      "city": "Leesburg",
+      "state": "VA"
+    },
+    {
+      "id": "anmol-singh",
+      "name": "Anmol Singh",
+      "specialty": "Surgical Oncology",
+      "hospital": "Sentara Cancer Network",
+      "zipCode": "22191",
+      "location": "Woodbridge, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 10,
+      "rating": 4.9,
+      "patientCount": 750,
+      "education": "MD, Stanford University",
+      "clinicalTrials": 4,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast",
+        "colorectal",
+        "pancreatic"
+      ],
+      "doctorStyles": [
+        "collaborative in decision-making",
+        "detail-oriented",
+        "patient and a good listener"
+      ],
+      "awards": [
+        "Rising Star Award",
+        "Surgical Excellence"
+      ],
+      "scores": {
+        "waitTime": 0.62,
+        "communication": 0.91,
+        "emotionalSupport": 0.78,
+        "knowledgeable": 0.8,
+        "personalConnection": 0.74,
+        "experience": 0.5975
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "POS",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Kaiser Permanente": [
+            "Medicaid"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": false,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs"
+        ]
+      },
+      "address": "2296 Opitz Blvd",
+      "city": "Woodbridge",
+      "state": "VA"
+    },
+    {
+      "id": "anne-favret",
+      "name": "Anne Favret",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 18,
+      "rating": 4.8,
+      "patientCount": 1200,
+      "education": "MD, Duke University",
+      "clinicalTrials": 9,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast",
+        "lung",
+        "melanoma"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "holistic and whole-person oriented",
+        "transparent about risks and outcomes"
+      ],
+      "awards": [
+        "Patient's Choice Award",
+        "Top Doctor 2022"
+      ],
+      "scores": {
+        "waitTime": 0.58,
+        "communication": 0.79,
+        "emotionalSupport": 0.77,
+        "knowledgeable": 0.8,
+        "personalConnection": 0.87,
+        "experience": 0.7655
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "HMO",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care",
+          "Foundation Grants"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "chao-yin",
+      "name": "Chao Yin",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 11,
+      "rating": 4.7,
+      "patientCount": 800,
+      "education": "MD, Yale School of Medicine",
+      "clinicalTrials": 6,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "colorectal",
+        "bladder"
+      ],
+      "doctorStyles": [
+        "highly data-driven",
+        "detail-oriented",
+        "conservative and guideline-focused"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.92,
+        "communication": 0.78,
+        "emotionalSupport": 0.76,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.678
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": false,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "christina-brzezniak",
+      "name": "Christina Brzezniak",
+      "specialty": "Medical Oncology",
+      "hospital": "Walter Reed National Military Medical Center",
+      "zipCode": "20190",
+      "location": "Reston, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 10,
+      "rating": 4.7,
+      "patientCount": 700,
+      "education": "MD, Uniformed Services University",
+      "clinicalTrials": 5,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "melanoma"
+      ],
+      "doctorStyles": [
+        "straightforward and to-the-point",
+        "assertive and decisive",
+        "experienced with complex cases"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.89,
+        "communication": 0.74,
+        "emotionalSupport": 0.73,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.6015
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Elevance": [
+            "EPO",
+            "Medicare",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": false,
+        "slidingScaleFees": false,
+        "charityCareProgramAvailable": false,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "TRICARE Programs"
+        ]
+      },
+      "address": "1850 Town Center Pkwy",
+      "city": "Reston",
+      "state": "VA"
+    },
+    {
+      "id": "daniel-chong",
+      "name": "Daniel Chong",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 8,
+      "rating": 4.6,
+      "patientCount": 600,
+      "education": "MD, Georgetown University",
+      "clinicalTrials": 4,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast",
+        "lung",
+        "prostate"
+      ],
+      "doctorStyles": [
+        "takes time to explain options",
+        "patient and a good listener",
+        "calm and reassuring"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.41,
+        "communication": 0.75,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.6,
+        "personalConnection": 0.6,
+        "experience": 0.637
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Amerihealth Caritas": [
+            "Medicaid"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "Medicare",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "danijela-jelovac",
+      "name": "Danijela Jelovac",
+      "specialty": "Medical Oncology",
+      "hospital": "Georgetown Lombardi Cancer Center",
+      "zipCode": "22201",
+      "location": "Arlington, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 16,
+      "rating": 4.8,
+      "patientCount": 1000,
+      "education": "MD, PhD, University of Belgrade",
+      "clinicalTrials": 12,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast",
+        "melanoma",
+        "lung"
+      ],
+      "doctorStyles": [
+        "highly data-driven",
+        "open to innovative or experimental therapies",
+        "experienced with complex cases"
+      ],
+      "awards": [
+        "Research Excellence Award",
+        "Top Doctor 2023"
+      ],
+      "scores": {
+        "waitTime": 0.62,
+        "communication": 0.85,
+        "emotionalSupport": 0.72,
+        "knowledgeable": 0.84,
+        "personalConnection": 0.6,
+        "experience": 0.7005
+      },
+      "insurance": {
+        "acceptsMedicaid": false,
+        "plans": {}
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": false,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "High",
+        "patientAssistancePrograms": [
+          "Foundation Grants"
+        ]
+      },
+      "address": "1635 N George Mason Dr",
+      "city": "Arlington",
+      "state": "VA"
+    },
+    {
+      "id": "david-weintritt",
+      "name": "David Weintritt",
+      "specialty": "Surgical Oncology",
+      "hospital": "Inova Breast Care Institute",
+      "zipCode": "22314",
+      "location": "Alexandria, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 20,
+      "rating": 4.8,
+      "patientCount": 1100,
+      "education": "MD, University of Maryland",
+      "clinicalTrials": 8,
+      "hospitalType": "community",
+      "cancerSpecialties": [
+        "breast"
+      ],
+      "doctorStyles": [
+        "experienced with complex cases",
+        "detail-oriented",
+        "transparent about risks and outcomes"
+      ],
+      "awards": [
+        "Surgical Excellence Award",
+        "Top Surgeon 2023"
+      ],
+      "scores": {
+        "waitTime": 0.49,
+        "communication": 0.74,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.74,
+        "personalConnection": 0.6,
+        "experience": 0.7295
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Amerihealth Caritas": [
+            "Medicaid"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "Medicare"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Elevance": [
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Molina": [
+            "Medicaid",
+            "Medicare"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "1500 Duke St",
+      "city": "Alexandria",
+      "state": "VA"
+    },
+    {
+      "id": "dipti-patel-donnelly",
+      "name": "Dipti Patel-Donnelly",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 19,
+      "rating": 4.8,
+      "patientCount": 1150,
+      "education": "MD, Brown University",
+      "clinicalTrials": 10,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast",
+        "lung",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "culturally sensitive",
+        "holistic and whole-person oriented"
+      ],
+      "awards": [
+        "Patient's Choice Award",
+        "Top Doctor 2022"
+      ],
+      "scores": {
+        "waitTime": 0.65,
+        "communication": 0.73,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.806
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "HMO",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care",
+          "Foundation Grants"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "elizabeth-feldman",
+      "name": "Elizabeth Feldman",
+      "specialty": "Radiation Oncology",
+      "hospital": "Holy Cross Hospital Cancer Center",
+      "zipCode": "20190",
+      "location": "Reston, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 17,
+      "rating": 4.7,
+      "patientCount": 900,
+      "education": "MD, Harvard Medical School",
+      "clinicalTrials": 6,
+      "hospitalType": "community",
+      "cancerSpecialties": [
+        "breast",
+        "lung",
+        "prostate"
+      ],
+      "doctorStyles": [
+        "calm and reassuring",
+        "takes time to explain options",
+        "transparent about risks and outcomes"
+      ],
+      "awards": [
+        "Compassionate Care Award"
+      ],
+      "scores": {
+        "waitTime": 0.24,
+        "communication": 0.76,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.74,
+        "personalConnection": 0.6,
+        "experience": 0.762
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "Medicare"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Elevance": [
+            "EPO",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "MD State Medicaid": [
+            "Medicaid"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Hospital Charity Care",
+          "State Programs"
+        ]
+      },
+      "address": "1850 Town Center Pkwy",
+      "city": "Reston",
+      "state": "VA"
+    },
+    {
+      "id": "felasfa-wodajo",
+      "name": "Felasfa Wodajo",
+      "specialty": "Orthopedic Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 22,
+      "rating": 4.5,
+      "patientCount": 600,
+      "education": "MD, Harvard Medical School",
+      "clinicalTrials": 4,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "other"
+      ],
+      "doctorStyles": [
+        "straightforward and to-the-point",
+        "assertive and decisive",
+        "detail-oriented"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.27,
+        "communication": 0.24,
+        "emotionalSupport": 0.27,
+        "knowledgeable": 0.4,
+        "personalConnection": 0.28,
+        "experience": 0.7185
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": false,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "geoffrey-moorer",
+      "name": "Geoffrey Moorer",
+      "specialty": "Hematology-Oncology",
+      "hospital": "Sentara Cancer Network",
+      "zipCode": "22191",
+      "location": "Woodbridge, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 15,
+      "rating": 4.6,
+      "patientCount": 850,
+      "education": "MD, University of Virginia",
+      "clinicalTrials": 5,
+      "hospitalType": "community",
+      "cancerSpecialties": [
+        "leukemia",
+        "lymphoma",
+        "breast"
+      ],
+      "doctorStyles": [
+        "collaborative in decision-making",
+        "patient and a good listener",
+        "proactive and responsive"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.6,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.6,
+        "personalConnection": 0.6,
+        "experience": 0.6805
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "HMO",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "POS",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "HMO",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "2296 Opitz Blvd",
+      "city": "Woodbridge",
+      "state": "VA"
+    },
+    {
+      "id": "harold-agbahiwe",
+      "name": "Harold Agbahiwe",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 20,
+      "rating": 4.8,
+      "patientCount": 1200,
+      "education": "MD, Howard University",
+      "clinicalTrials": 11,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "colorectal",
+        "prostate"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "culturally sensitive",
+        "patient and a good listener"
+      ],
+      "awards": [
+        "Top Doctor 2023",
+        "Excellence in Oncology"
+      ],
+      "scores": {
+        "waitTime": 0.49,
+        "communication": 0.76,
+        "emotionalSupport": 0.74,
+        "knowledgeable": 0.74,
+        "personalConnection": 0.6,
+        "experience": 0.8225
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care",
+          "Foundation Grants"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "hernan-vargas",
+      "name": "Hernan Vargas",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22033",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 16,
+      "rating": 4.7,
+      "patientCount": 950,
+      "education": "MD, University of Buenos Aires",
+      "clinicalTrials": 7,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "culturally sensitive",
+        "collaborative in decision-making"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.58,
+        "communication": 0.69,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.7405
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "HMO",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "3301 Woodburn Rd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "igryl-cordero",
+      "name": "Igryl Cordero",
+      "specialty": "Medical Oncology",
+      "hospital": "Novant Health Cancer Institute",
+      "zipCode": "20110",
+      "location": "Manassas, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 13,
+      "rating": 4.7,
+      "patientCount": 800,
+      "education": "MD, University of the Philippines",
+      "clinicalTrials": 5,
+      "hospitalType": "community",
+      "cancerSpecialties": [
+        "breast",
+        "lung",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "patient and a good listener",
+        "culturally sensitive"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.76,
+        "communication": 0.77,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.689
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Hospital Charity Care",
+          "State Programs"
+        ]
+      },
+      "address": "8650 Sudley Rd",
+      "city": "Manassas",
+      "state": "VA"
+    },
+    {
+      "id": "ivan-aksentijevich",
+      "name": "Ivan Aksentijevich",
+      "specialty": "Hematology-Oncology",
+      "hospital": "Inova Cancer Center",
+      "zipCode": "22304",
+      "location": "Alexandria, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 25,
+      "rating": 4.9,
+      "patientCount": 1300,
+      "education": "MD, PhD, Belgrade University",
+      "clinicalTrials": 14,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "leukemia",
+        "lymphoma",
+        "other"
+      ],
+      "doctorStyles": [
+        "highly data-driven",
+        "experienced with complex cases",
+        "open to innovative or experimental therapies"
+      ],
+      "awards": [
+        "Research Excellence Award",
+        "Top Doctor 2023",
+        "Lifetime Achievement Award"
+      ],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.78,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.74,
+        "personalConnection": 0.6,
+        "experience": 0.89
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care",
+          "Foundation Grants"
+        ]
+      },
+      "address": "4660 Kenmore Ave",
+      "city": "Alexandria",
+      "state": "VA"
+    },
+    {
+      "id": "jacob-ninan",
+      "name": "Jacob Ninan",
+      "specialty": "Medical Oncology",
+      "hospital": "Inova Cancer Center",
+      "zipCode": "22304",
+      "location": "Alexandria, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 12,
+      "rating": 4.7,
+      "patientCount": 750,
+      "education": "MD, Christian Medical College",
+      "clinicalTrials": 5,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "patient and a good listener",
+        "holistic and whole-person oriented"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.92,
+        "communication": 0.76,
+        "emotionalSupport": 0.73,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.6685
+      },
+      "insurance": {
+        "acceptsMedicaid": false,
+        "plans": {}
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": false,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "High",
+        "patientAssistancePrograms": [
+          "Foundation Grants"
+        ]
+      },
+      "address": "4660 Kenmore Ave",
+      "city": "Alexandria",
+      "state": "VA"
+    },
+    {
+      "id": "jessica-heintz",
+      "name": "Jessica Heintz",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 14,
+      "rating": 4.7,
+      "patientCount": 900,
+      "education": "MD, University of Virginia",
+      "clinicalTrials": 6,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast",
+        "lung",
+        "melanoma"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "takes time to explain options",
+        "holistic and whole-person oriented"
+      ],
+      "awards": [
+        "Compassionate Care Award"
+      ],
+      "scores": {
+        "waitTime": 0.76,
+        "communication": 0.69,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.6,
+        "personalConnection": 0.6,
+        "experience": 0.766
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "POS",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "john-feigert",
+      "name": "John Feigert",
+      "specialty": "Medical Oncology",
+      "hospital": "Georgetown Lombardi Cancer Center",
+      "zipCode": "22201",
+      "location": "Arlington, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 22,
+      "rating": 4.8,
+      "patientCount": 1150,
+      "education": "MD, Georgetown University",
+      "clinicalTrials": 10,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast",
+        "lung",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "experienced with complex cases",
+        "transparent about risks and outcomes",
+        "collaborative in decision-making"
+      ],
+      "awards": [
+        "Top Doctor 2023",
+        "Excellence in Oncology"
+      ],
+      "scores": {
+        "waitTime": 0.58,
+        "communication": 0.74,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.818
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "Medicare"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "United Healthcare": [
+            "Medicaid"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care",
+          "Foundation Grants"
+        ]
+      },
+      "address": "1635 N George Mason Dr",
+      "city": "Arlington",
+      "state": "VA"
+    },
+    {
+      "id": "keeran-sampat",
+      "name": "Keeran Sampat",
+      "specialty": "Hematology-Oncology",
+      "hospital": "Georgetown Lombardi Cancer Center",
+      "zipCode": "22201",
+      "location": "Arlington, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 15,
+      "rating": 4.8,
+      "patientCount": 900,
+      "education": "MD, University of Pennsylvania",
+      "clinicalTrials": 8,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "leukemia",
+        "lymphoma",
+        "breast"
+      ],
+      "doctorStyles": [
+        "highly data-driven",
+        "proactive and responsive",
+        "experienced with complex cases"
+      ],
+      "awards": [
+        "Research Excellence Award"
+      ],
+      "scores": {
+        "waitTime": 0.74,
+        "communication": 0.77,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.74,
+        "personalConnection": 0.6,
+        "experience": 0.7165
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "Medicare",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "RI State Medicaid": [
+            "Medicaid"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Foundation Grants"
+        ]
+      },
+      "address": "1635 N George Mason Dr",
+      "city": "Arlington",
+      "state": "VA"
+    },
+    {
+      "id": "kevin-diasti",
+      "name": "Kevin Diasti",
+      "specialty": "Surgical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "20176",
+      "location": "Leesburg, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 14,
+      "rating": 4.7,
+      "patientCount": 800,
+      "education": "MD, University of Maryland",
+      "clinicalTrials": 5,
+      "hospitalType": "community",
+      "cancerSpecialties": [
+        "breast",
+        "melanoma",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "detail-oriented",
+        "transparent about risks and outcomes",
+        "experienced with complex cases"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.69,
+        "emotionalSupport": 0.74,
+        "knowledgeable": 0.78,
+        "personalConnection": 0.6,
+        "experience": 0.6925
+      },
+      "insurance": {
+        "acceptsMedicaid": false,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "PPO"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": false,
+        "charityCareProgramAvailable": false,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": []
+      },
+      "address": "224 Cornwall St NW",
+      "city": "Leesburg",
+      "state": "VA"
+    },
+    {
+      "id": "lindy-rosal",
+      "name": "Lindy Rosal",
+      "specialty": "Medical Oncology",
+      "hospital": "Sentara Cancer Network",
+      "zipCode": "22191",
+      "location": "Woodbridge, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 10,
+      "rating": 4.6,
+      "patientCount": 650,
+      "education": "MD, Virginia Commonwealth University",
+      "clinicalTrials": 4,
+      "hospitalType": "community",
+      "cancerSpecialties": [
+        "breast",
+        "lung",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "patient and a good listener",
+        "calm and reassuring"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.77,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.608
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "POS",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "MD State Medicaid": [
+            "Medicaid"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Hospital Charity Care",
+          "State Programs"
+        ]
+      },
+      "address": "2296 Opitz Blvd",
+      "city": "Woodbridge",
+      "state": "VA"
+    },
+    {
+      "id": "mitul-gandhi",
+      "name": "Mitul Gandhi",
+      "specialty": "Medical Oncology",
+      "hospital": "Novant Health Cancer Institute",
+      "zipCode": "20110",
+      "location": "Manassas, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 18,
+      "rating": 4.8,
+      "patientCount": 1100,
+      "education": "MD, University of Pittsburgh",
+      "clinicalTrials": 9,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "collaborative in decision-making",
+        "takes time to explain options"
+      ],
+      "awards": [
+        "Top Doctor 2023"
+      ],
+      "scores": {
+        "waitTime": 0.77,
+        "communication": 0.8,
+        "emotionalSupport": 0.72,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.7885
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Kaiser Permanente": [
+            "Medicaid",
+            "Medicare"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care",
+          "Foundation Grants"
+        ]
+      },
+      "address": "8650 Sudley Rd",
+      "city": "Manassas",
+      "state": "VA"
+    },
+    {
+      "id": "muhammad-siddiqui",
+      "name": "Muhammad Siddiqui",
+      "specialty": "Medical Oncology",
+      "hospital": "Novant Health Cancer Institute",
+      "zipCode": "20110",
+      "location": "Manassas, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 15,
+      "rating": 4.7,
+      "patientCount": 850,
+      "education": "MD, Aga Khan University",
+      "clinicalTrials": 6,
+      "hospitalType": "community",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "prostate"
+      ],
+      "doctorStyles": [
+        "culturally sensitive",
+        "empathetic",
+        "patient and a good listener"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.6,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.6,
+        "personalConnection": 0.6,
+        "experience": 0.6975
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Elevance": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "MD State Medicaid": [
+            "Medicaid"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Hospital Charity Care",
+          "State Programs"
+        ]
+      },
+      "address": "8650 Sudley Rd",
+      "city": "Manassas",
+      "state": "VA"
+    },
+    {
+      "id": "neel-belani",
+      "name": "Neel Belani",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 11,
+      "rating": 4.7,
+      "patientCount": 700,
+      "education": "MD, University of Virginia",
+      "clinicalTrials": 4,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "takes time to explain options",
+        "collaborative in decision-making",
+        "proactive and responsive"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.76,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.635
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "PPO"
+          ],
+          "Cigna": [
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "robert-marsh",
+      "name": "Robert Marsh",
+      "specialty": "Medical Oncology",
+      "hospital": "Novant Health Cancer Institute",
+      "zipCode": "20110",
+      "location": "Manassas, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 18,
+      "rating": 4.7,
+      "patientCount": 1000,
+      "education": "MD, University of Michigan",
+      "clinicalTrials": 8,
+      "hospitalType": "community",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "prostate"
+      ],
+      "doctorStyles": [
+        "conservative and guideline-focused",
+        "transparent about risks and outcomes",
+        "detail-oriented"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.6,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.6,
+        "personalConnection": 0.6,
+        "experience": 0.763
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "8650 Sudley Rd",
+      "city": "Manassas",
+      "state": "VA"
+    },
+    {
+      "id": "samuel-lee",
+      "name": "Samuel Lee",
+      "specialty": "Medical Oncology",
+      "hospital": "Novant Health Cancer Institute",
+      "zipCode": "20110",
+      "location": "Manassas, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 13,
+      "rating": 4.7,
+      "patientCount": 800,
+      "education": "MD, University of California",
+      "clinicalTrials": 5,
+      "hospitalType": "community",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "patient and a good listener",
+        "culturally sensitive"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.69,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.6775
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "POS",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Hospital Charity Care",
+          "State Programs"
+        ]
+      },
+      "address": "8650 Sudley Rd",
+      "city": "Manassas",
+      "state": "VA"
+    },
+    {
+      "id": "sandeep-khandhar",
+      "name": "Sandeep Khandhar",
+      "specialty": "Surgical Oncology",
+      "hospital": "Inova Cancer Center",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 20,
+      "rating": 4.9,
+      "patientCount": 1200,
+      "education": "MD, University of Virginia",
+      "clinicalTrials": 10,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "experienced with complex cases",
+        "detail-oriented",
+        "transparent about risks and outcomes"
+      ],
+      "awards": [
+        "Surgical Excellence Award",
+        "Top Doctor 2023"
+      ],
+      "scores": {
+        "waitTime": 0.74,
+        "communication": 0.92,
+        "emotionalSupport": 0.72,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.826
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "shruti-tiwari",
+      "name": "Shruti Tiwari",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "20176",
+      "location": "Leesburg, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 10,
+      "rating": 4.7,
+      "patientCount": 700,
+      "education": "MD, All India Institute of Medical Sciences",
+      "clinicalTrials": 4,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast",
+        "lung",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "culturally sensitive",
+        "patient and a good listener"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.76,
+        "emotionalSupport": 0.76,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.638
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Amerihealth Caritas": [
+            "Medicaid"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "HMO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Elevance": [
+            "Medicaid",
+            "Medicare",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "MD State Medicaid": [
+            "Medicaid"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care",
+          "State Programs"
+        ]
+      },
+      "address": "224 Cornwall St NW",
+      "city": "Leesburg",
+      "state": "VA"
+    },
+    {
+      "id": "stephanie-akbari",
+      "name": "Stephanie Akbari",
+      "specialty": "Surgical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 22,
+      "rating": 4.9,
+      "patientCount": 1300,
+      "education": "MD, University of Virginia",
+      "clinicalTrials": 11,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "breast"
+      ],
+      "doctorStyles": [
+        "empathetic",
+        "holistic and whole-person oriented",
+        "experienced with complex cases"
+      ],
+      "awards": [
+        "Top Surgeon 2023",
+        "Patient's Choice Award",
+        "Excellence in Breast Surgery"
+      ],
+      "scores": {
+        "waitTime": 0.58,
+        "communication": 0.86,
+        "emotionalSupport": 0.92,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.8545
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Elevance": [
+            "Medicare",
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Humana": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Medium",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care",
+          "Foundation Grants"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    {
+      "id": "tejas-suresh",
+      "name": "Tejas Suresh",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "20186",
+      "location": "Warrenton, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 12,
+      "rating": 4.7,
+      "patientCount": 750,
+      "education": "MD, University of Pennsylvania",
+      "clinicalTrials": 5,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "takes time to explain options",
+        "collaborative in decision-making",
+        "proactive and responsive"
+      ],
+      "awards": [],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.69,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.69,
+        "personalConnection": 0.6,
+        "experience": 0.6885
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "POS",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "CMS Medicare": [
+            "Medicare"
+          ],
+          "CT State Medicaid": [
+            "Medicaid"
+          ],
+          "Elevance": [
+            "EPO",
+            "HMO",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "MD State Medicaid": [
+            "Medicaid"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care",
+          "State Programs"
+        ]
+      },
+      "address": "493 Blackwell Rd",
+      "city": "Warrenton",
+      "state": "VA"
+    },
+    {
+      "id": "timothy-mccarthy",
+      "name": "Timothy McCarthy",
+      "specialty": "Medical Oncology",
+      "hospital": "Virginia Cancer Specialists",
+      "zipCode": "22031",
+      "location": "Fairfax, VA",
+      "contactPhone": "",
+      "contactEmail": "",
+      "yearsExperience": 20,
+      "rating": 4.8,
+      "patientCount": 1100,
+      "education": "MD, Georgetown University",
+      "clinicalTrials": 9,
+      "hospitalType": "teaching",
+      "cancerSpecialties": [
+        "lung",
+        "breast",
+        "colorectal"
+      ],
+      "doctorStyles": [
+        "experienced with complex cases",
+        "conservative and guideline-focused",
+        "transparent about risks and outcomes"
+      ],
+      "awards": [
+        "Top Doctor 2023"
+      ],
+      "scores": {
+        "waitTime": 0.6,
+        "communication": 0.6,
+        "emotionalSupport": 0.6,
+        "knowledgeable": 0.6,
+        "personalConnection": 0.6,
+        "experience": 0.814
+      },
+      "insurance": {
+        "acceptsMedicaid": true,
+        "plans": {
+          "Aetna": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Massachusetts": [
+            "Medicare",
+            "PPO"
+          ],
+          "Blue Cross Blue Shield of Michigan": [
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "CareFirst BlueCross BlueShield": [
+            "EPO",
+            "Medicare",
+            "PPO"
+          ],
+          "Cigna": [
+            "HMO",
+            "Medicare",
+            "PPO"
+          ],
+          "Elevance": [
+            "PPO"
+          ],
+          "Excellus BlueCross BlueShield": [
+            "EPO",
+            "HMO",
+            "Medicare",
+            "POS",
+            "PPO"
+          ],
+          "HCSC": [
+            "Medicare",
+            "PPO"
+          ],
+          "Molina": [
+            "HMO",
+            "Medicaid",
+            "Medicare"
+          ],
+          "Regence Health Plans": [
+            "PPO"
+          ],
+          "United Healthcare": [
+            "HMO",
+            "Medicaid",
+            "Medicare",
+            "POS",
+            "PPO"
+          ]
+        }
+      },
+      "financialAid": {
+        "acceptsPaymentPlans": true,
+        "slidingScaleFees": true,
+        "charityCareProgramAvailable": true,
+        "financialCounselorAvailable": true,
+        "estimatedCopay": "Low",
+        "patientAssistancePrograms": [
+          "Manufacturer Programs",
+          "Hospital Charity Care"
+        ]
+      },
+      "address": "8503 Arlington Blvd",
+      "city": "Fairfax",
+      "state": "VA"
+    }
+  ]
+}
